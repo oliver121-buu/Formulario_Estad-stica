@@ -1,2 +1,3 @@
-# Formulario_Estad-stica
-Este es el formulario de Estadística
+# Formulario_Estadística
+
+Este es el formulario de Estadística realizado por Oliver Isaias Colque Blas
